@@ -58,7 +58,7 @@ POST /metadata/:user_principal
     "user_canister_id": "/* Principal, as text*/",
     "username": ""
   },
-  signature: {/* Very Large JSON object*/}
+  "signature": {/* Very Large JSON object*/}
 }
 ```
 
