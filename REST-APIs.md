@@ -35,7 +35,7 @@ If metadata exists:
 {
   "Ok": {
     "user_canister_id": "/*Principal, as a string*/",
-    "username": "" // empty string
+    "user_name": "" // empty string
   }
 }
 ```
@@ -56,7 +56,7 @@ POST /metadata/:user_principal
 {
   "metadata": {
     "user_canister_id": "/* Principal, as text*/",
-    "username": ""
+    "user_name": ""
   },
   "signature": {/* Very Large JSON object*/}
 }
