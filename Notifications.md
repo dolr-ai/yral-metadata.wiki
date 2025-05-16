@@ -2,7 +2,7 @@
 
 ## Backend Working
 
-### WIP: Architectural changes in progress removing redundant tokens https://github.com/dolr-ai/product-roadmap/issues/397
+### WIP: Architectural changes in progress removing redundant device fingerprinting https://github.com/dolr-ai/product-roadmap/issues/397
 
 ```mermaid
 sequenceDiagram
