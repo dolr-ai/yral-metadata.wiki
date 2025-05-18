@@ -96,6 +96,6 @@ Sends notification to a particular user principal
 POST /notifications/:user_principal/send
 
 {
-  "data": <ANY JSON PAYLOAD (NO STRINGS)>
+  "data": <ANY JSON PAYLOAD (NO DIRECT STRINGS)>
 }
 ```
