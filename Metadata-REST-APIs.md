@@ -62,6 +62,9 @@ POST /metadata/:user_principal
 }
 ```
 
+
+### Update Session as Registered.
+
 ```http
 POST /update_session_as_registered/:canister_id
 authorization: Bearer <ID TOKEN>
