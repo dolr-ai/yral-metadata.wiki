@@ -62,6 +62,13 @@ POST /metadata/:user_principal
 }
 ```
 
+```http
+POST /update_session_as_registered/:canister_id
+authorization: Bearer <ID TOKEN>
+{}
+```
+Id Token: https://github.com/dolr-ai/yral-auth-v2/wiki#id_token
+
 The following message must be signed from `@yral-dapp/identity`
 ```ts
 const msg = new Messsage()
