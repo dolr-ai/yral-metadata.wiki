@@ -114,3 +114,14 @@ DELETE /notifications/:user_principal
   "signature": {/* Very Large JSON object */}
 }
 ```
+
+### Send notification
+Sends notification to a particular user principal
+
+**Note: Needs to have a bearer auth key `Authorization: Bearer {token}` or could just use bearer auth method directly if your client provides that.**
+```http
+POST /notifications/:user_principal/send
+{
+  "data": <ANY JSON PAYLOAD (NO DIRECT STRINGS)>
+  "signature": {/* Very Large JSON object */}
+}
