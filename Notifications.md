@@ -123,8 +123,8 @@ Sends notification to a particular user principal
 POST /notifications/:user_principal/send
 {
   "data": {
-     "title": string,
-     "body": string
+     "title": "...",
+     "body": "..."
   },
   "signature": {/* Very Large JSON object */}
 }
